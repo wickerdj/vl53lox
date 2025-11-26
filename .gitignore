@@ -1,17 +1,30 @@
-# Zig build artifacts
+# Ignore everything by default
+*
+
+# Exceptions - Source code
+!src/
+!src/*
+
+# Exceptions - Build configuration
+!build.zig
+!build.zig.zon
+
+# Exceptions - Documentation
+!*.md
+
+# Exceptions - Git files
+!.gitignore
+!README.md
+!AGENTS.md
+
+# Keep these specific patterns ignored (even with exceptions)
 zig-out/
 zig-cache/
-
-# IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# OS files
 .DS_Store
 Thumbs.db
-
-# Backup files
 *~
 *.bak
