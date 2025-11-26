@@ -17,14 +17,3 @@
 !README.md
 !AGENTS.md
 
-# Keep these specific patterns ignored (even with exceptions)
-zig-out/
-zig-cache/
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-*~
-*.bak
